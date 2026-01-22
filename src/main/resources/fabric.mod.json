@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "mjolnir",
+  "version": "${version}",
+  "name": "Mjolnir",
+  "description": "Mjolnir hammer with dash, lightning strikes, and lightning-based mining.",
+  "icon": "assets/mjolnir/icon.png",
+  "authors": ["Dmor"],
+  "contributors": ["Gummy, Rugrat"],
+  "contact": {
+    "homepage": "https://github.com/dmor-me/Mjolnir",
+    "issues": "https://github.com/dmor-me/Mjolnir/issues",
+    "sources": "https://github.com/dmor-me/Mjolnir"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.mjolnir.MjolnirMod"],
+    "client": ["com.example.mjolnir.MjolnirClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric": "*",
+    "minecraft": ">=1.21"
+  }
+}
